@@ -13,6 +13,22 @@ Copy-and-run examples for calling [Wisekit's Apify Actors](https://apify.com/wis
 
 Failed or blocked results are free in all three Actors.
 
+## Use from an AI agent (MCP and Agent Skills)
+
+Point any MCP client (Claude Code, Cursor, VS Code, Codex) at the official Apify MCP server with our Actors pinned. The agent signs in to Apify, and each run is billed to that Apify account per result.
+
+| Job | MCP URL | MCP Registry entry |
+|---|---|---|
+| Company jobs and hiring signals | `https://mcp.apify.com/?tools=wisekit/ats-job-feed` | `io.github.wisekit001/company-jobs-feed` |
+| Website tech stack, contacts, domain, screenshots | `https://mcp.apify.com/?tools=wisekit/tech-stack-detector,wisekit/contact-finder,wisekit/domain-lookup,wisekit/website-screenshot` | `io.github.wisekit001/website-intel` |
+| AI search visibility | `https://mcp.apify.com/?tools=wisekit/ai-search-visibility-tracker` | `io.github.wisekit001/ai-search-visibility` |
+| Shopify store finder and price monitor | `https://mcp.apify.com/?tools=wisekit/store-qualifier,wisekit/product-price-monitor` | `io.github.wisekit001/shopify-store-research` |
+| Competitor ads (Meta and Google ad libraries) | `https://mcp.apify.com/?tools=wisekit/competitor-ads` | `io.github.wisekit001/competitor-ads` |
+
+Claude Code: `claude mcp add --transport http apify "https://mcp.apify.com/?tools=wisekit/ats-job-feed"`
+
+The [`skills/`](skills/) folder has Agent Skills (`SKILL.md`) that tell an agent when and how to use each one: [hiring-signals](skills/hiring-signals/SKILL.md), [website-tech-stack](skills/website-tech-stack/SKILL.md), [ai-search-visibility](skills/ai-search-visibility/SKILL.md) and [shopify-store-finder](skills/shopify-store-finder/SKILL.md). Copy a folder into your agent's skills directory (for example `~/.claude/skills/`).
+
 ## Before you start
 
 1. Create a free [Apify account](https://console.apify.com/sign-up) and copy your API token from **Settings → API & Integrations**.
