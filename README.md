@@ -64,11 +64,6 @@ curl -s -X POST "https://api.apify.com/v2/acts/wisekit~ats-job-feed/run-sync-get
   -d '{"companies": ["demo"], "demoMode": true}'
 ```
 
-## AI agents (MCP)
-
-Each Actor is also a tool on Apify's MCP server, for Claude, Cursor and other MCP clients:
-`https://mcp.apify.com?tools=wisekit/ats-job-feed,wisekit/tech-stack-detector,wisekit/ai-search-visibility-tracker`
-
 ## Questions
 
 Open an issue here or on the Actor's **Issues** tab on Apify. The ATS Job Feed is not affiliated with Greenhouse, Lever, Ashby or Workable; the AI Visibility Tracker is not affiliated with OpenAI, Perplexity, Google or Anthropic.
